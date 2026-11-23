@@ -41,6 +41,8 @@
     fprintf(stdout, ##__VA_ARGS__);                  \
     fprintf(stdout, "\n");                           \
   } while (0)
+#elif defined(NO_SHERPA_ONNX_LOGE)
+#define SHERPA_ONNX_LOGE(...)
 #else
 #define SHERPA_ONNX_LOGE(...)                        \
   do {                                               \
