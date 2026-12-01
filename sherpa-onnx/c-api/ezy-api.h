@@ -72,6 +72,15 @@
  *   https://github.com/arbazsiddiqui/voxlock
  */
 
+// 2025-2026
+// 
+// Modified by paul@epicyclism.com to add ResultBasic() for a simplified result
+// interface that includes the token IDs and count, but not the timestamps or
+// JSON.
+//
+// Otherwise retains the original sherpa-onnx C API, which is still available
+//
+
 #ifndef SHERPA_ONNX_C_API_C_API_H_
 #define SHERPA_ONNX_C_API_C_API_H_
 

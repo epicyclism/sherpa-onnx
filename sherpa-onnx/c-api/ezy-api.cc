@@ -2,7 +2,7 @@
 //
 // Copyright (c)  2023  Xiaomi Corporation
 
-#include "sherpa-onnx/c-api/c-api.h"
+#include "sherpa-onnx/c-api/ezy-api.h"
 
 #include <algorithm>
 #include <cstring>
